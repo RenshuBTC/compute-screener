@@ -27,7 +27,8 @@ Four steps per index day (every calendar day, US Central), one index per GPU fam
 
 A family added after the start (catalog.FAMILY_START) is indexed from its first day: its offers before then are
 recorded but not used (an added family with no start yet is collected only), the providers first priced in its first
-14 days count at once (later ones after the shadow period), its index starts on the first day at least five providers
+14 days count at once (later ones after the shadow period, which ends on SHADOW_END: from that day every provider
+counts from its first day), its index starts on the first day at least five providers
 are priced (the cross-section), and the node-size, region and CPU factors stay those calibrated on the first seven
 families (CALIBRATION_GPUS), so adding a family changes nothing for the families already indexed.
 
@@ -67,7 +68,12 @@ MIN_PAIR_PROVIDERS = 2     # providers needed to calibrate a node/variant factor
 MIN_PAIR_GROUPS = 5        # matched groups needed to calibrate a region/CPU factor
 ANOMALY_MOVE = 0.05        # day-over-day index move flagged for review
 CHAIN_GAP_DAYS = 7         # the index chains from the last published day within this many days
-SHADOW_DAYS = 14           # a provider first collected after the panel start counts after 14 days
+SHADOW_DAYS = 14           # a provider first collected after the panel start counted after 14 days, until SHADOW_END
+# The owner's decision of 2026-11-18: the 14-day wait before a newly collected provider counts is removed. From this
+# US Central day a provider counts from its first day of collection (a chained index still needs two days of its
+# prices to measure a change); the days before keep the rule they were computed with, so every final value recomputes
+# as it was published.
+SHADOW_END = "2026-11-17"
 V4_START = "2026-10-24"    # first index day calculated with 4.0; providers collected before it count at once
 V41_START = "2026-10-24"   # 4.1 applied (owner): its added providers count at once, from their second day of prices
 ADDED_41 = frozenset({"lium", "vultr", "together", "massedcompute", "latitude", "digitalocean", "civo", "crusoe",
@@ -601,10 +607,10 @@ def eligible(first, day, shadow_from, provider=None, gpu=None):
     a chained index still needs two days of its prices to measure a change). For a family added later
     (FAMILY_START), the panel is the providers first priced in its first SHADOW_DAYS days (its index starts on the
     first day five of them are priced), which count at once; a provider first priced later serves the shadow period.
-    The 4.1 exception is for the first seven families only."""
+    The 4.1 exception is for the first seven families only. From SHADOW_END there is no wait."""
     if not first:
         return False
-    if not day:
+    if not day or day >= SHADOW_END:
         return True
     start = FAMILY_START.get(gpu)
     if start:

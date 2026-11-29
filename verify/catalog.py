@@ -107,6 +107,7 @@ PROVIDER_NAMES = {
     # added in methodology 4.1 (2026-10-24)
     "lium": "Lium", "vultr": "Vultr", "together": "Together AI",
     "massedcompute": "Massed Compute", "latitude": "Latitude.sh", "digitalocean": "DigitalOcean", "civo": "Civo",
+    "ecohash": "EcoHash",   # added 2026-11-18
     "crusoe": "Crusoe via Shadeform", "imwt": "IMWT via Shadeform",
     "boostrun": "BoostRun via Shadeform", "voltagepark": "Voltage Park via Shadeform",
     "denvr": "Denvr via Shadeform", "excesssupply": "Excess Supply via Shadeform",
