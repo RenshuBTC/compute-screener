@@ -563,6 +563,20 @@ ok    2026-12-05 RTX 5090  published 0.6983, recomputed 0.6983  (5 providers, 5 
 ok    2026-12-05 RTX 4090  published 0.522, recomputed 0.522  (6 providers, 5 priced that day; 0.5262 x 0.992189 from 2026-12-04)
 ok    2026-12-05  every input file matches its SHA-256; the day's state reproduces
 ok    2026-12-05  1056356 price readings at 1111 collections rebuild every offer's counts and sums in the day's records
+ok    2026-12-06 H100  published 3.9522, recomputed 3.9522  (18 providers, 17 priced that day; 3.9618 x 0.997575 from 2026-12-05)
+ok    2026-12-06 H200  published 5.3949, recomputed 5.3949  (12 providers, 11 priced that day; 5.4063 x 0.997901 from 2026-12-05)
+ok    2026-12-06 A100  published 1.7147, recomputed 1.7147  (13 providers, 12 priced that day; 1.7106 x 1.002397 from 2026-12-05)
+ok    2026-12-06 B200  published 8.8351, recomputed 8.8351  (9 providers, 8 priced that day; 8.9312 x 0.989239 from 2026-12-05)
+ok    2026-12-06 B300  published 9.6252, recomputed 9.6252  (9 providers, 8 priced that day; 9.6731 x 0.995051 from 2026-12-05)
+ok    2026-12-06 RTX PRO 6000  published 2.2868, recomputed 2.2868  (10 providers, 9 priced that day; 2.2821 x 1.002038 from 2026-12-05)
+ok    2026-12-06 L40S  published 1.4634, recomputed 1.4634  (12 providers, 10 priced that day; 1.4633 x 1.000035 from 2026-12-05)
+ok    2026-12-06 RTX A6000  published 0.6043, recomputed 0.6043  (7 providers, 6 priced that day; 0.5997 x 1.007801 from 2026-12-05)
+ok    2026-12-06 RTX 6000 Ada  published 0.8721, recomputed 0.8721  (5 providers, 5 priced that day; 0.876 x 0.995580 from 2026-12-05)
+ok    2026-12-06 L40  published 0.9389, recomputed 0.9389  (5 providers, 3 priced that day; 0.9164 x 1.024472 from 2026-12-05)
+ok    2026-12-06 RTX 5090  published 0.7039, recomputed 0.7039  (5 providers, 5 priced that day; 0.6983 x 1.008016 from 2026-12-05)
+ok    2026-12-06 RTX 4090  published 0.5183, recomputed 0.5183  (6 providers, 5 priced that day; 0.522 x 0.992807 from 2026-12-05)
+ok    2026-12-06  every input file matches its SHA-256; the day's state reproduces
+ok    2026-12-06  1030538 price readings at 1060 collections rebuild every offer's counts and sums in the day's records
 ok    2026-10-22 Alibaba  published 0.5635, recomputed 0.5635  (2 models)
 ok    2026-10-22 Anthropic  published 5.15, recomputed 5.15  (5 models)
 ok    2026-10-22 DeepSeek  published 0.2859, recomputed 0.2859  (2 models)
@@ -1187,9 +1201,26 @@ ok    2026-12-04 Xiaomi  published 0.0347, recomputed 0.0347  (2 models)
 ok    2026-12-04 Z.ai  published 0.1751, recomputed 0.1751  (4 models)
 ok    2026-12-04 inclusionAI  published 0.0972, recomputed 0.0972  (1 models)
 ok    2026-12-04 xAI  published 0.735, recomputed 0.735  (1 models)
+ok    2026-12-05 Alibaba  published 0.0624, recomputed 0.0624  (3 models)
+ok    2026-12-05 Anthropic  published 0.6942, recomputed 0.6942  (4 models)
+ok    2026-12-05 DeepSeek  published 0.0277, recomputed 0.0277  (2 models)
+ok    2026-12-05 Google  published 0.4561, recomputed 0.4561  (5 models)
+ok    2026-12-05 Meta  published 0.0171, recomputed 0.0171  (2 models)
+ok    2026-12-05 MiniMax  published 0.0731, recomputed 0.0731  (3 models)
+ok    2026-12-05 Mistral  published 0.1659, recomputed 0.1659  (1 models)
+ok    2026-12-05 Moonshot AI  published 0.5405, recomputed 0.5405  (2 models)
+ok    2026-12-05 NVIDIA  published 0.0404, recomputed 0.0404  (1 models)
+ok    2026-12-05 OpenAI  published 0.2932, recomputed 0.2932  (6 models)
+ok    2026-12-05 StepFun  published 0.234, recomputed 0.234  (1 models)
+ok    2026-12-05 Tencent  published 0.0252, recomputed 0.0252  (2 models)
+ok    2026-12-05 Thinking Machines  published 0.0721, recomputed 0.0721  (1 models)
+ok    2026-12-05 Xiaomi  published 0.0348, recomputed 0.0348  (2 models)
+ok    2026-12-05 Z.ai  published 0.1855, recomputed 0.1855  (4 models)
+ok    2026-12-05 inclusionAI  published 0.0972, recomputed 0.0972  (1 models)
+ok    2026-12-05 xAI  published 0.735, recomputed 0.735  (1 models)
 note  started since this copy's catalog (data/families.json): RTX 5090 from 2026-11-06
 note  this copy of catalog.py differs from the one that wrote the gpu manifests from 2026-10-23
 note  this copy of method.py differs from the one that wrote the gpu manifests from 2026-10-23
 note  this copy of recompute.py differs from the one that wrote the gpu manifests from 2026-10-23
 
-1189 checked, 0 mismatches: every value reproduces
+1220 checked, 0 mismatches: every value reproduces
