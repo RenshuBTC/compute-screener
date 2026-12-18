@@ -1,2 +1,2 @@
-GPU prices: 2026-12-17T14:05:01Z
-Token prices: 2026-12-17T13:09:57Z
+GPU prices: 2026-12-18T13:57:01Z
+Token prices: 2026-12-18T05:28:55Z

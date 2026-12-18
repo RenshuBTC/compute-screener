@@ -407,7 +407,8 @@ date,gpu,usd_per_gpu_hour,final,weekly_history,restated
 2026-12-14,H100,3.974,true,false,false
 2026-12-15,H100,3.956,true,false,false
 2026-12-16,H100,3.9448,true,false,false
-2026-12-17,H100,3.961,false,false,false
+2026-12-17,H100,3.9574,true,false,false
+2026-12-18,H100,3.9298,false,false,false
 2025-10-23,H200,3.5815,true,true,true
 2025-10-30,H200,3.5815,true,true,true
 2025-11-06,H200,3.5815,true,true,true
@@ -515,7 +516,8 @@ date,gpu,usd_per_gpu_hour,final,weekly_history,restated
 2026-12-14,H200,5.3697,true,false,false
 2026-12-15,H200,5.3705,true,false,false
 2026-12-16,H200,5.3768,true,false,false
-2026-12-17,H200,5.3832,false,false,false
+2026-12-17,H200,5.3688,true,false,false
+2026-12-18,H200,5.3681,false,false,false
 2025-10-23,A100,1.6528,true,true,true
 2025-10-30,A100,1.6528,true,true,true
 2025-11-06,A100,1.6528,true,true,true
@@ -924,7 +926,8 @@ date,gpu,usd_per_gpu_hour,final,weekly_history,restated
 2026-12-14,A100,1.7419,true,false,false
 2026-12-15,A100,1.7252,true,false,false
 2026-12-16,A100,1.7185,true,false,false
-2026-12-17,A100,1.7292,false,false,false
+2026-12-17,A100,1.7277,true,false,false
+2026-12-18,A100,1.7264,false,false,false
 2025-10-23,B200,5.4454,true,true,true
 2025-10-30,B200,5.5866,true,true,true
 2025-11-06,B200,5.5866,true,true,true
@@ -1032,7 +1035,8 @@ date,gpu,usd_per_gpu_hour,final,weekly_history,restated
 2026-12-14,B200,9.027,true,false,false
 2026-12-15,B200,8.8204,true,false,false
 2026-12-16,B200,8.827,true,false,false
-2026-12-17,B200,8.823,false,false,false
+2026-12-17,B200,8.8337,true,false,false
+2026-12-18,B200,8.7801,false,false,false
 2026-04-02,B300,6.8821,true,true,true
 2026-04-09,B300,6.8821,true,true,true
 2026-04-16,B300,7.123,true,true,true
@@ -1117,7 +1121,8 @@ date,gpu,usd_per_gpu_hour,final,weekly_history,restated
 2026-12-14,B300,9.5427,true,false,false
 2026-12-15,B300,9.4948,true,false,false
 2026-12-16,B300,9.4819,true,false,false
-2026-12-17,B300,9.4803,false,false,false
+2026-12-17,B300,9.5569,true,false,false
+2026-12-18,B300,9.5414,false,false,false
 2025-10-23,RTX PRO 6000,1.5421,true,true,true
 2025-10-30,RTX PRO 6000,1.5378,true,true,true
 2025-11-06,RTX PRO 6000,1.5378,true,true,true
@@ -1225,4 +1230,5 @@ date,gpu,usd_per_gpu_hour,final,weekly_history,restated
 2026-12-14,RTX PRO 6000,2.2826,true,false,false
 2026-12-15,RTX PRO 6000,2.2887,true,false,false
 2026-12-16,RTX PRO 6000,2.2788,true,false,false
-2026-12-17,RTX PRO 6000,2.2796,false,false,false
+2026-12-17,RTX PRO 6000,2.283,true,false,false
+2026-12-18,RTX PRO 6000,2.2896,false,false,false
