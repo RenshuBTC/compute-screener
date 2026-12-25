@@ -718,6 +718,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Anthropic,0.6274,true,false
 2026-12-22,Anthropic,0.6245,true,false
 2026-12-23,Anthropic,0.6195,true,false
+2026-12-24,Anthropic,0.6164,true,false
 2025-01-01,OpenAI,0.3665,true,true
 2025-01-02,OpenAI,0.449,true,true
 2025-01-03,OpenAI,0.8679,true,true
@@ -1437,6 +1438,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,OpenAI,0.2732,true,false
 2026-12-22,OpenAI,0.2653,true,false
 2026-12-23,OpenAI,0.2847,true,false
+2026-12-24,OpenAI,0.2924,true,false
 2025-01-01,Google,0.0294,true,true
 2025-01-02,Google,0.0293,true,true
 2025-01-03,Google,0.0294,true,true
@@ -2133,6 +2135,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Google,0.4343,true,false
 2026-12-22,Google,0.4295,true,false
 2026-12-23,Google,0.4608,true,false
+2026-12-24,Google,0.4495,true,false
 2025-01-01,xAI,2.08,true,true
 2025-01-02,xAI,2.08,true,true
 2025-01-03,xAI,2.08,true,true
@@ -2851,6 +2854,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,xAI,0.735,true,false
 2026-12-22,xAI,0.735,true,false
 2026-12-23,xAI,0.735,true,false
+2026-12-24,xAI,0.735,true,false
 2026-08-06,Meta,0.323,true,true
 2026-08-07,Meta,0.323,true,true
 2026-08-08,Meta,0.323,true,true
@@ -2990,6 +2994,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Meta,0.0136,true,false
 2026-12-22,Meta,0.0142,true,false
 2026-12-23,Meta,0.0141,true,false
+2026-12-24,Meta,0.0136,true,false
 2025-07-12,Moonshot AI,0.2275,true,true
 2025-07-13,Moonshot AI,0.2275,true,true
 2025-07-14,Moonshot AI,0.2275,true,true
@@ -3518,6 +3523,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Moonshot AI,0.514,true,false
 2026-12-22,Moonshot AI,0.514,true,false
 2026-12-23,Moonshot AI,0.514,true,false
+2026-12-24,Moonshot AI,0.514,true,false
 2025-11-13,Alibaba,0.2861,true,true
 2025-11-14,Alibaba,0.2583,true,true
 2025-11-15,Alibaba,0.2219,true,true
@@ -3845,6 +3851,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Alibaba,0.0134,true,false
 2026-12-22,Alibaba,0.0134,true,false
 2026-12-23,Alibaba,0.0134,true,false
+2026-12-24,Alibaba,0.0171,true,false
 2025-01-01,DeepSeek,0.0318,true,true
 2025-01-02,DeepSeek,0.0318,true,true
 2025-01-03,DeepSeek,0.0318,true,true
@@ -4564,6 +4571,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,DeepSeek,0.0271,true,false
 2026-12-22,DeepSeek,0.027,true,false
 2026-12-23,DeepSeek,0.0271,true,false
+2026-12-24,DeepSeek,0.027,true,false
 2025-07-29,Z.ai,0.1897,true,true
 2025-07-30,Z.ai,0.1897,true,true
 2025-07-31,Z.ai,0.1897,true,true
@@ -5076,6 +5084,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Z.ai,0.2118,true,false
 2026-12-22,Z.ai,0.1885,true,false
 2026-12-23,Z.ai,0.1756,true,false
+2026-12-24,Z.ai,0.2024,true,false
 2026-01-26,Xiaomi,0.0237,true,true
 2026-01-27,Xiaomi,0.0237,true,true
 2026-01-28,Xiaomi,0.0237,true,true
@@ -5407,6 +5416,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Xiaomi,0.0349,true,false
 2026-12-22,Xiaomi,0.0344,true,false
 2026-12-23,Xiaomi,0.0347,true,false
+2026-12-24,Xiaomi,0.0343,true,false
 2026-03-15,StepFun,0.0324,true,true
 2026-03-16,StepFun,0.0324,true,true
 2026-03-17,StepFun,0.0324,true,true
@@ -5690,6 +5700,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,StepFun,0.234,true,false
 2026-12-22,StepFun,0.234,true,false
 2026-12-23,StepFun,0.234,true,false
+2026-12-24,StepFun,0.234,true,false
 2025-01-15,MiniMax,0.209,true,true
 2025-01-16,MiniMax,0.209,true,true
 2025-01-17,MiniMax,0.209,true,true
@@ -6394,6 +6405,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,MiniMax,0.1058,true,false
 2026-12-22,MiniMax,0.0772,true,false
 2026-12-23,MiniMax,0.0785,true,false
+2026-12-24,MiniMax,0.101,true,false
 2025-01-01,Mistral,0.1971,true,true
 2025-01-02,Mistral,0.1953,true,true
 2025-01-03,Mistral,0.1947,true,true
@@ -7041,6 +7053,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Mistral,0.0203,true,false
 2026-12-22,Mistral,0.0216,true,false
 2026-12-23,Mistral,0.0219,true,false
+2026-12-24,Mistral,0.0216,true,false
 2026-02-18,NVIDIA,0.02,true,true
 2026-02-19,NVIDIA,0.02,true,true
 2026-02-20,NVIDIA,0.02,true,true
@@ -7349,6 +7362,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,NVIDIA,0.0404,true,false
 2026-12-22,NVIDIA,0.0404,true,false
 2026-12-23,NVIDIA,0.0404,true,false
+2026-12-24,NVIDIA,0.0404,true,false
 2026-11-14,Thinking Machines,0.0721,true,false
 2026-11-15,Thinking Machines,0.0721,true,false
 2026-11-16,Thinking Machines,0.0721,true,false
@@ -7389,6 +7403,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Thinking Machines,0.0472,true,false
 2026-12-22,Thinking Machines,0.0721,true,false
 2026-12-23,Thinking Machines,0.0721,true,false
+2026-12-24,Thinking Machines,0.0721,true,false
 2026-07-21,Tencent,0.0498,true,true
 2026-07-22,Tencent,0.0498,true,true
 2026-07-23,Tencent,0.0498,true,true
@@ -7544,6 +7559,7 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,Tencent,0.0263,true,false
 2026-12-22,Tencent,0.0138,true,false
 2026-12-23,Tencent,0.0138,true,false
+2026-12-24,Tencent,0.0076,true,false
 2026-10-03,inclusionAI,0.0146,true,true
 2026-10-04,inclusionAI,0.0146,true,true
 2026-10-05,inclusionAI,0.0146,true,true
@@ -7625,3 +7641,4 @@ date,company,usd_per_1m_tokens,final,rebuilt_history
 2026-12-21,inclusionAI,0.0243,true,false
 2026-12-22,inclusionAI,0.0243,true,false
 2026-12-23,inclusionAI,0.0243,true,false
+2026-12-24,inclusionAI,0.0243,true,false
