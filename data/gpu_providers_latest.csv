@@ -1,67 +1,67 @@
 gpu,provider,average_usd_per_gpu_hour,prices,status,read_at
-H100,Lium,2.4517,5,observed,2026-12-27T14:37:07Z
-H100,Vast.ai,2.7238,33,observed,2026-12-27T14:37:07Z
-H100,Akash,2.76,1,observed,2026-12-27T14:37:07Z
-H100,Denvr via Shadeform,3.0174,0,imputed: no capacity at any collection,
-H100,RunPod,3.0618,6,observed,2026-12-27T14:37:07Z
-H100,Massed Compute,3.4325,8,observed,2026-12-27T14:37:07Z
-H100,Jarvis Labs,3.49,1,observed,2026-12-27T14:37:07Z
-H100,Scaleway,3.5345,7,observed,2026-12-27T14:37:07Z
-H100,OVHcloud,3.5637,3,observed,2026-12-27T14:37:07Z
-H100,Together AI,3.99,1,observed,2026-12-27T14:37:07Z
-H100,Nebius,4.5,1,observed,2026-12-27T14:37:07Z
-H100,Lambda,4.7201,4,observed,2026-12-27T14:37:07Z
-H100,DigitalOcean,5.3092,0,imputed: no capacity at any collection,
-H100,Verda (DataCrunch),5.675,5,observed,2026-12-27T14:37:07Z
-H100,CoreWeave,8.07,1,observed,2026-12-27T13:22:37Z
-H200,Lium,4.2286,8,observed,2026-12-27T14:37:07Z
-H200,Excess Supply via Shadeform,4.3616,8,observed,2026-12-27T14:37:07Z
-H200,Vast.ai,4.4521,85,observed,2026-12-27T14:37:07Z
-H200,RunPod,4.4643,3,observed,2026-12-27T14:37:07Z
-H200,Jarvis Labs,4.59,1,observed,2026-12-27T14:37:07Z
-H200,Massed Compute,4.7035,6,observed,2026-12-27T14:37:07Z
-H200,Nebius,5.4,1,observed,2026-12-27T14:37:07Z
-H200,Together AI,5.99,1,observed,2026-12-27T14:37:07Z
-H200,Verda (DataCrunch),7.9756,4,observed,2026-12-27T14:37:07Z
-H200,CoreWeave,8.14,1,observed,2026-12-27T13:22:37Z
-A100,Vast.ai,1.1168,103,observed,2026-12-27T14:37:07Z
-A100,Lium,1.1721,8,observed,2026-12-27T14:37:07Z
-A100,Akash,1.2072,2,observed,2026-12-27T14:37:07Z
-A100,Massed Compute,1.5217,8,observed,2026-12-27T14:37:07Z
-A100,Excess Supply via Shadeform,1.7625,4,observed,2026-12-27T14:37:07Z
-A100,RunPod,1.8022,5,observed,2026-12-27T14:37:07Z
-A100,Verda (DataCrunch),2.2083,6,observed,2026-12-27T14:37:07Z
-A100,Crusoe via Shadeform,2.3023,9,observed,2026-12-27T14:37:07Z
-A100,Denvr via Shadeform,2.3481,4,observed,2026-12-27T14:37:07Z
-A100,Vultr,2.7873,0,imputed: prices incomplete,
-A100,Lambda,3.1888,4,observed,2026-12-27T14:37:07Z
-A100,DigitalOcean,4.1267,0,imputed: no price collected,
-B200,RunPod,7.485,2,observed,2026-12-27T14:37:07Z
-B200,Vast.ai,7.7971,29,observed,2026-12-27T14:37:07Z
-B200,Lium,7.8331,0,imputed: prices incomplete,
-B200,Lambda,7.89,3,observed,2026-12-27T14:37:07Z
-B200,Vultr,8.4182,0,imputed: no capacity at any collection,
-B200,Nebius,8.5,1,observed,2026-12-27T14:37:07Z
-B200,Together AI,9.29,1,observed,2026-12-27T14:37:07Z
-B200,Verda (DataCrunch),9.405,4,observed,2026-12-27T14:37:07Z
-B200,CoreWeave,14.38,1,observed,2026-12-27T13:22:37Z
-B300,Latitude.sh,8.0,1,observed,2026-12-27T14:37:07Z
-B300,RunPod,8.115,2,observed,2026-12-27T14:37:07Z
-B300,Excess Supply via Shadeform,9.077,4,observed,2026-12-27T14:37:07Z
-B300,Vast.ai,9.366,43,observed,2026-12-27T14:37:07Z
-B300,Lium,9.378,0,imputed: marketplace book too thin,
-B300,Lambda,9.5,1,observed,2026-12-27T14:37:07Z
-B300,Nebius,9.5,1,observed,2026-12-27T14:37:07Z
-B300,Together AI,11.49,1,observed,2026-12-27T14:37:07Z
-B300,Verda (DataCrunch),15.15,4,observed,2026-12-27T14:37:07Z
-B300,CoreWeave,18.8,1,observed,2026-12-27T13:22:37Z
-RTX PRO 6000,Vast.ai,1.493,347,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,Lium,1.5687,21,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,Nebius,1.8,1,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,EcoHash,1.89,3,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,Akash,2.095,2,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,RunPod,2.1188,5,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,Jarvis Labs,2.19,1,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,Excess Supply via Shadeform,2.7359,0,imputed: prices incomplete,
-RTX PRO 6000,Verda (DataCrunch),3.1472,4,observed,2026-12-27T14:37:07Z
-RTX PRO 6000,CoreWeave,4.9,1,observed,2026-12-27T13:22:37Z
+H100,Lium,2.4528,0,imputed: marketplace book too thin,
+H100,Akash,2.76,1,observed,2026-12-28T17:53:01Z
+H100,Vast.ai,2.8064,38,observed,2026-12-28T17:53:01Z
+H100,Denvr via Shadeform,3.0522,0,imputed: no capacity at any collection,
+H100,RunPod,3.0618,6,observed,2026-12-28T17:53:01Z
+H100,Massed Compute,3.4325,8,observed,2026-12-28T17:53:01Z
+H100,Jarvis Labs,3.49,1,observed,2026-12-28T17:50:01Z
+H100,Scaleway,3.5345,7,observed,2026-12-28T17:51:08Z
+H100,OVHcloud,3.5637,3,observed,2026-12-28T17:50:01Z
+H100,Together AI,3.99,1,observed,2026-12-28T17:50:01Z
+H100,Nebius,4.5,1,observed,2026-12-28T17:50:01Z
+H100,Lambda,4.7201,4,observed,2026-12-28T17:50:01Z
+H100,DigitalOcean,5.3286,0,imputed: no capacity at any collection,
+H100,Verda (DataCrunch),5.675,5,observed,2026-12-28T17:51:08Z
+H100,CoreWeave,8.07,1,observed,2026-12-28T08:53:34Z
+H200,Lium,4.0977,9,observed,2026-12-28T17:53:01Z
+H200,Vast.ai,4.3319,90,observed,2026-12-28T17:53:01Z
+H200,Excess Supply via Shadeform,4.3616,8,observed,2026-12-28T17:53:01Z
+H200,RunPod,4.4643,3,observed,2026-12-28T17:53:01Z
+H200,Jarvis Labs,4.59,1,observed,2026-12-28T17:50:01Z
+H200,Massed Compute,4.7035,6,observed,2026-12-28T17:50:01Z
+H200,Nebius,5.4,1,observed,2026-12-28T17:50:01Z
+H200,Together AI,5.99,1,observed,2026-12-28T17:50:01Z
+H200,Verda (DataCrunch),7.9756,4,observed,2026-12-28T17:51:08Z
+H200,CoreWeave,8.14,1,observed,2026-12-28T08:53:34Z
+A100,Lium,1.0471,9,observed,2026-12-28T17:53:01Z
+A100,Vast.ai,1.1302,112,observed,2026-12-28T17:53:01Z
+A100,Akash,1.2072,2,observed,2026-12-28T17:53:01Z
+A100,Massed Compute,1.5217,8,observed,2026-12-28T17:53:01Z
+A100,Excess Supply via Shadeform,1.7625,4,observed,2026-12-28T17:53:01Z
+A100,RunPod,1.8022,5,observed,2026-12-28T17:53:01Z
+A100,Verda (DataCrunch),2.1493,6,observed,2026-12-28T17:51:08Z
+A100,Crusoe via Shadeform,2.3023,9,observed,2026-12-28T17:53:01Z
+A100,Denvr via Shadeform,2.3481,4,observed,2026-12-28T17:53:01Z
+A100,Vultr,2.7519,0,imputed: prices incomplete,
+A100,Lambda,3.1888,4,observed,2026-12-28T17:50:01Z
+A100,DigitalOcean,4.0742,0,imputed: no price collected,
+B200,RunPod,7.485,2,observed,2026-12-28T17:53:01Z
+B200,Vast.ai,7.6785,31,observed,2026-12-28T17:53:01Z
+B200,Lium,7.7859,0,imputed: prices incomplete,
+B200,Lambda,7.89,3,observed,2026-12-28T17:50:01Z
+B200,Vultr,8.3674,0,imputed: no capacity at any collection,
+B200,Nebius,8.5,1,observed,2026-12-28T17:50:01Z
+B200,Verda (DataCrunch),9.1546,4,observed,2026-12-28T17:51:08Z
+B200,Together AI,9.29,1,observed,2026-12-28T17:50:01Z
+B200,CoreWeave,14.38,1,observed,2026-12-28T08:53:34Z
+B300,Latitude.sh,8.0,1,observed,2026-12-28T17:50:01Z
+B300,RunPod,8.115,2,observed,2026-12-28T17:53:01Z
+B300,Excess Supply via Shadeform,9.077,4,observed,2026-12-28T17:53:01Z
+B300,Lium,9.4297,0,imputed: marketplace book too thin,
+B300,Lambda,9.5,1,observed,2026-12-28T17:50:01Z
+B300,Nebius,9.5,1,observed,2026-12-28T17:50:01Z
+B300,Vast.ai,9.5086,77,observed,2026-12-28T17:53:01Z
+B300,Together AI,11.49,1,observed,2026-12-28T17:50:01Z
+B300,Verda (DataCrunch),15.05,4,observed,2026-12-28T17:51:08Z
+B300,CoreWeave,18.8,1,observed,2026-12-28T08:53:34Z
+RTX PRO 6000,Vast.ai,1.4912,352,observed,2026-12-28T17:53:01Z
+RTX PRO 6000,Lium,1.5931,17,observed,2026-12-28T17:53:01Z
+RTX PRO 6000,Nebius,1.8,1,observed,2026-12-28T17:50:01Z
+RTX PRO 6000,EcoHash,1.89,3,observed,2026-12-28T17:50:01Z
+RTX PRO 6000,RunPod,2.1188,5,observed,2026-12-28T17:53:01Z
+RTX PRO 6000,Jarvis Labs,2.19,1,observed,2026-12-28T17:50:01Z
+RTX PRO 6000,Akash,2.2953,2,observed,2026-12-28T17:53:01Z
+RTX PRO 6000,Excess Supply via Shadeform,2.7619,0,imputed: prices incomplete,
+RTX PRO 6000,Verda (DataCrunch),3.0842,4,observed,2026-12-28T17:51:08Z
+RTX PRO 6000,CoreWeave,4.9,1,observed,2026-12-28T08:53:34Z
