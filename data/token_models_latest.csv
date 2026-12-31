@@ -1,42 +1,41 @@
 date,company,model,model_id,usd_per_1m_input,usd_per_1m_output,usd_per_1m_blended,share_of_company_tokens,url,usd_per_1m_cache_read,usd_per_1m_at_mix
-2026-12-29,Anthropic,Claude Opus 5.5,anthropic/claude-opus-5.5,4.0,20.0,8.0,0.338186,https://computescreener.com/models/claude-opus-5-5,0.2,0.854
-2026-12-29,Anthropic,Claude Haiku 5.5,anthropic/claude-haiku-5.5,0.1,0.5,0.2,0.226689,https://computescreener.com/models/claude-haiku-5-5,0.01,0.0257
-2026-12-29,Anthropic,Claude Opus 5.6,anthropic/claude-opus-5.6,4.0,20.0,8.0,0.141053,https://computescreener.com/models/claude-opus-5-6,0.2,0.854
-2026-12-29,Anthropic,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,2.0,10.0,4.0,0.130397,https://computescreener.com/models/claude-sonnet-5-5,0.1,0.427
-2026-12-29,Anthropic,Claude Sonnet 5.6,anthropic/claude-sonnet-5.6,2.0,10.0,4.0,0.119636,https://computescreener.com/models/claude-sonnet-5-6,0.1,0.427
-2026-12-29,Anthropic,Claude Fable 5.2,anthropic/claude-fable-5.2,8.0,40.0,16.0,0.044038,https://computescreener.com/models/claude-fable-5-2,0.2,1.534
-2026-12-29,OpenAI,GPT-6 Luna,openai/gpt-6-luna,0.1,0.5,0.2,0.583578,https://computescreener.com/models/gpt-6-luna,0.01,0.0257
-2026-12-29,OpenAI,GPT-6.3 Astra,openai/gpt-6.3-astra,8.0,40.0,16.0,0.108971,https://computescreener.com/models/gpt-6-3-astra,0.4,1.708
-2026-12-29,OpenAI,GPT-6.2 Sol,openai/gpt-6.2-sol,2.0,10.0,4.0,0.104496,https://computescreener.com/models/gpt-6-2-sol,0.1,0.427
-2026-12-29,OpenAI,GPT-6.1 Terra,openai/gpt-6.1-terra,1.0,5.0,2.0,0.08067,https://computescreener.com/models/gpt-6-1-terra,0.05,0.2135
-2026-12-29,OpenAI,GPT-6.1 Sol,openai/gpt-6.1-sol,2.0,10.0,4.0,0.0651,https://computescreener.com/models/gpt-6-1-sol,0.1,0.427
-2026-12-29,OpenAI,GPT-5.6 Luna,openai/gpt-5.6-luna,0.2,1.2,0.45,0.057185,https://computescreener.com/models/gpt-5-6-luna,0.02,0.0534
-2026-12-29,Google,Gemini 4 Neon,google/gemini-4-neon,3.0,15.0,6.0,0.51848,https://computescreener.com/models/gemini-4-neon,0.15,0.6405
-2026-12-29,Google,Gemini 3.8 Flash,google/gemini-3.8-flash,0.75,3.75,1.5,0.260466,https://computescreener.com/models/gemini-3-8-flash,0.075,0.19275
-2026-12-29,Google,Gemini 3 Flash Preview,google/gemini-3-flash-preview,0.5,3.0,1.125,0.115664,https://computescreener.com/models/gemini-3-flash-preview,0.05,0.1335
-2026-12-29,Google,Gemini Helium,google/gemini-helium,1.5,7.5,3.0,0.10539,https://computescreener.com/models/gemini-helium,0.075,0.32025
-2026-12-29,xAI,Grok 4.7,x-ai/grok-4.7,2.0,6.0,3.0,1.0,https://computescreener.com/models/grok-4-7,0.5,0.735
-2026-12-29,Meta,Muse Ember 1.1,meta/muse-ember-1.1,0.07,0.35,0.14,1.0,https://computescreener.com/models/muse-ember-1-1,0.002,0.01364
-2026-12-29,Moonshot AI,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,2.0,10.0,4.0,0.642804,https://computescreener.com/models/kimi-k3-1-pro,0.2,0.514
-2026-12-29,Moonshot AI,Kimi K3.2 Flash,moonshotai/kimi-k3.2-flash,0.3,1.2,0.525,0.357196,https://computescreener.com/models/kimi-k3-2-flash,0.006,0.05322
-2026-12-29,Alibaba,Qwen4 35B A3B,qwen/qwen4-35b-a3b,0.06,0.36,0.135,0.812048,https://computescreener.com/models/qwen4-35b-a3b,0.003,0.01341
-2026-12-29,Alibaba,Qwen3.8 Flash,qwen/qwen3.8-flash,0.15,0.47,0.23,0.187952,https://computescreener.com/models/qwen3-8-flash,0.016,0.03662
-2026-12-29,DeepSeek,DeepSeek V4.1 Flash 1214,deepseek/deepseek-v4.1-flash-1214,0.15,0.6,0.2625,0.800301,https://computescreener.com/models/deepseek-v4-1-flash-1214,0.003,0.02661
-2026-12-29,DeepSeek,DeepSeek V4.1 Flash 1017,deepseek/deepseek-v4.1-flash-1017,0.15,0.6,0.2625,0.19511,https://computescreener.com/models/deepseek-v4-1-flash-1017,0.003,0.02661
-2026-12-29,DeepSeek,DeepSeek V4 Pro 0813,deepseek/deepseek-v4-pro-0813,0.66,1.98,0.99,0.004589,https://computescreener.com/models/deepseek-v4-pro-0813,0.022,0.11814
-2026-12-29,Z.ai,GLM 5.3 Flash,z-ai/glm-5.3-flash,0.15,0.5,0.2375,0.677203,https://computescreener.com/models/glm-5-3-flash,0.03,0.0491
-2026-12-29,Z.ai,GLM 5.3,z-ai/glm-5.3,1.4,4.4,2.15,0.17429,https://computescreener.com/models/glm-5-3,0.26,0.4382
-2026-12-29,Z.ai,GLM 5.4,z-ai/glm-5.4,1.4,4.4,2.15,0.080623,https://computescreener.com/models/glm-5-4,0.26,0.4382
-2026-12-29,Z.ai,GLM 5.2,z-ai/glm-5.2,1.4,4.4,2.15,0.067884,https://computescreener.com/models/glm-5-2,0.26,0.4382
-2026-12-29,Xiaomi,MiMo-V2.6-Flash,xiaomi/mimo-v2.6-flash,0.14,0.28,0.175,0.700885,https://computescreener.com/models/mimo-v2-6-flash,0.0028,0.022036
-2026-12-29,Xiaomi,MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro,0.435,0.87,0.54375,0.299115,https://computescreener.com/models/mimo-v2-6-pro,0.0036,0.064032
-2026-12-29,StepFun,stepfun/step-5-preview-20261008,stepfun/step-5-preview-20261008,1.0,2.7,1.425,1.0,https://computescreener.com/models/step-5-preview-20261008,0.1,0.234
-2026-12-29,MiniMax,MiniMax M4,minimax/minimax-m4,0.8,3.1,1.375,0.70012,https://computescreener.com/models/minimax-m4,0.05,0.1705
-2026-12-29,MiniMax,MiniMax M3.1 Flash,minimax/minimax-m3.1-flash,0.15,0.6,0.2625,0.2515,https://computescreener.com/models/minimax-m3-1-flash,0.015,0.03705
-2026-12-29,MiniMax,MiniMax M3,minimax/minimax-m3,0.3,1.2,0.525,0.04838,https://computescreener.com/models/minimax-m3,0.06,0.1002
-2026-12-29,Mistral,Mistral 5 Flash,mistralai/mistral-5-flash,0.105,0.3,0.15375,0.845295,https://computescreener.com/models/mistral-5-flash,0.0125,0.026475
-2026-12-29,Mistral,Mistral 5 Nano,mistralai/mistral-5-nano,0.0525,0.15,0.076875,0.154705,https://computescreener.com/models/mistral-5-nano,0.00625,0.013237
-2026-12-29,NVIDIA,Nemotron 3.5 Super VL,nvidia/nemotron-3.5-super-vl,0.15,0.5,0.2375,1.0,https://computescreener.com/models/nemotron-3-5-super-vl,0.02,0.0404
-2026-12-29,Thinking Machines,Inkling 2 Mini,thinkingmachines/inkling-2-mini,0.075,0.3,0.13125,1.0,https://computescreener.com/models/inkling-2-mini,0.015,0.02505
-2026-12-29,Tencent,Hy4.1 flash,tencent/hy4.1-flash,0.035,0.1405,0.061375,1.0,https://computescreener.com/models/hy4-1-flash,0.0015,0.00691
-2026-12-29,inclusionAI,Ling 3.1 Flash,inclusionai/ling-3.1-flash,0.4,1.2,0.6,1.0,https://computescreener.com/models/ling-3-1-flash,0.08,0.1296
+2026-12-30,Anthropic,Claude Opus 5.5,anthropic/claude-opus-5.5,4.0,20.0,8.0,0.343687,https://computescreener.com/models/claude-opus-5-5,0.2,0.854
+2026-12-30,Anthropic,Claude Haiku 5.5,anthropic/claude-haiku-5.5,0.1,0.5,0.2,0.23555,https://computescreener.com/models/claude-haiku-5-5,0.01,0.0257
+2026-12-30,Anthropic,Claude Opus 5.6,anthropic/claude-opus-5.6,4.0,20.0,8.0,0.140653,https://computescreener.com/models/claude-opus-5-6,0.2,0.854
+2026-12-30,Anthropic,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,2.0,10.0,4.0,0.122513,https://computescreener.com/models/claude-sonnet-5-5,0.1,0.427
+2026-12-30,Anthropic,Claude Sonnet 5.6,anthropic/claude-sonnet-5.6,2.0,10.0,4.0,0.113421,https://computescreener.com/models/claude-sonnet-5-6,0.1,0.427
+2026-12-30,Anthropic,Claude Fable 5.2,anthropic/claude-fable-5.2,8.0,40.0,16.0,0.044175,https://computescreener.com/models/claude-fable-5-2,0.2,1.534
+2026-12-30,OpenAI,GPT-6 Luna,openai/gpt-6-luna,0.1,0.5,0.2,0.540247,https://computescreener.com/models/gpt-6-luna,0.01,0.0257
+2026-12-30,OpenAI,GPT-6.2 Sol,openai/gpt-6.2-sol,2.0,10.0,4.0,0.136584,https://computescreener.com/models/gpt-6-2-sol,0.1,0.427
+2026-12-30,OpenAI,GPT-6.3 Astra,openai/gpt-6.3-astra,8.0,40.0,16.0,0.13087,https://computescreener.com/models/gpt-6-3-astra,0.4,1.708
+2026-12-30,OpenAI,GPT-6.1 Sol,openai/gpt-6.1-sol,2.0,10.0,4.0,0.071237,https://computescreener.com/models/gpt-6-1-sol,0.1,0.427
+2026-12-30,OpenAI,GPT-6.1 Terra,openai/gpt-6.1-terra,1.0,5.0,2.0,0.065125,https://computescreener.com/models/gpt-6-1-terra,0.05,0.2135
+2026-12-30,OpenAI,GPT-5.6 Luna,openai/gpt-5.6-luna,0.2,1.2,0.45,0.055937,https://computescreener.com/models/gpt-5-6-luna,0.02,0.0534
+2026-12-30,Google,Gemini 4 Neon,google/gemini-4-neon,3.0,15.0,6.0,0.512792,https://computescreener.com/models/gemini-4-neon,0.15,0.6405
+2026-12-30,Google,Gemini 3.8 Flash,google/gemini-3.8-flash,0.75,3.75,1.5,0.25635,https://computescreener.com/models/gemini-3-8-flash,0.075,0.19275
+2026-12-30,Google,Gemini 3 Flash Preview,google/gemini-3-flash-preview,0.5,3.0,1.125,0.11699,https://computescreener.com/models/gemini-3-flash-preview,0.05,0.1335
+2026-12-30,Google,Gemini Helium,google/gemini-helium,1.5,7.5,3.0,0.113867,https://computescreener.com/models/gemini-helium,0.075,0.32025
+2026-12-30,xAI,Grok 4.7,x-ai/grok-4.7,2.0,6.0,3.0,1.0,https://computescreener.com/models/grok-4-7,0.5,0.735
+2026-12-30,Meta,Muse Ember 1.1,meta/muse-ember-1.1,0.07,0.35,0.14,1.0,https://computescreener.com/models/muse-ember-1-1,0.002,0.01364
+2026-12-30,Moonshot AI,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,2.0,10.0,4.0,0.624358,https://computescreener.com/models/kimi-k3-1-pro,0.2,0.514
+2026-12-30,Moonshot AI,Kimi K3.2 Flash,moonshotai/kimi-k3.2-flash,0.3,1.2,0.525,0.375642,https://computescreener.com/models/kimi-k3-2-flash,0.006,0.05322
+2026-12-30,Alibaba,Qwen4 35B A3B,qwen/qwen4-35b-a3b,0.06,0.36,0.135,1.0,https://computescreener.com/models/qwen4-35b-a3b,0.003,0.01341
+2026-12-30,DeepSeek,DeepSeek V4.1 Flash 1214,deepseek/deepseek-v4.1-flash-1214,0.15,0.6,0.2625,0.818481,https://computescreener.com/models/deepseek-v4-1-flash-1214,0.003,0.02661
+2026-12-30,DeepSeek,DeepSeek V4.1 Flash 1017,deepseek/deepseek-v4.1-flash-1017,0.15,0.6,0.2625,0.177631,https://computescreener.com/models/deepseek-v4-1-flash-1017,0.003,0.02661
+2026-12-30,DeepSeek,DeepSeek V4 Pro 0813,deepseek/deepseek-v4-pro-0813,0.66,1.98,0.99,0.003888,https://computescreener.com/models/deepseek-v4-pro-0813,0.022,0.11814
+2026-12-30,Z.ai,GLM 5.3 Flash,z-ai/glm-5.3-flash,0.15,0.5,0.2375,0.675119,https://computescreener.com/models/glm-5-3-flash,0.03,0.0491
+2026-12-30,Z.ai,GLM 5.3,z-ai/glm-5.3,1.4,4.4,2.15,0.157558,https://computescreener.com/models/glm-5-3,0.26,0.4382
+2026-12-30,Z.ai,GLM 5.4,z-ai/glm-5.4,1.4,4.4,2.15,0.089147,https://computescreener.com/models/glm-5-4,0.26,0.4382
+2026-12-30,Z.ai,GLM 5.2,z-ai/glm-5.2,1.4,4.4,2.15,0.078176,https://computescreener.com/models/glm-5-2,0.26,0.4382
+2026-12-30,Xiaomi,MiMo-V2.6-Flash,xiaomi/mimo-v2.6-flash,0.14,0.28,0.175,0.700992,https://computescreener.com/models/mimo-v2-6-flash,0.0028,0.022036
+2026-12-30,Xiaomi,MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro,0.435,0.87,0.54375,0.299008,https://computescreener.com/models/mimo-v2-6-pro,0.0036,0.064032
+2026-12-30,StepFun,stepfun/step-5-preview-20261008,stepfun/step-5-preview-20261008,1.0,2.7,1.425,1.0,https://computescreener.com/models/step-5-preview-20261008,0.1,0.234
+2026-12-30,MiniMax,MiniMax M4,minimax/minimax-m4,0.8,3.1,1.375,0.64205,https://computescreener.com/models/minimax-m4,0.05,0.1705
+2026-12-30,MiniMax,MiniMax M3.1 Flash,minimax/minimax-m3.1-flash,0.15,0.6,0.2625,0.302593,https://computescreener.com/models/minimax-m3-1-flash,0.015,0.03705
+2026-12-30,MiniMax,MiniMax M3,minimax/minimax-m3,0.3,1.2,0.525,0.055357,https://computescreener.com/models/minimax-m3,0.06,0.1002
+2026-12-30,Mistral,Mistral 5 Flash,mistralai/mistral-5-flash,0.105,0.3,0.15375,0.701132,https://computescreener.com/models/mistral-5-flash,0.0125,0.026475
+2026-12-30,Mistral,Mistral 5 Nano,mistralai/mistral-5-nano,0.0525,0.15,0.076875,0.298868,https://computescreener.com/models/mistral-5-nano,0.00625,0.013237
+2026-12-30,NVIDIA,Nemotron 3.5 Super VL,nvidia/nemotron-3.5-super-vl,0.15,0.5,0.2375,1.0,https://computescreener.com/models/nemotron-3-5-super-vl,0.02,0.0404
+2026-12-30,Thinking Machines,Inkling 2 Small,thinkingmachines/inkling-2-small,0.3,1.0,0.475,1.0,https://computescreener.com/models/inkling-2-small,0.03,0.0721
+2026-12-30,Tencent,Hy4.1 flash,tencent/hy4.1-flash,0.035,0.1405,0.061375,1.0,https://computescreener.com/models/hy4-1-flash,0.0015,0.00691
+2026-12-30,inclusionAI,Ling 3.1 Flash,inclusionai/ling-3.1-flash,0.4,1.2,0.6,1.0,https://computescreener.com/models/ling-3-1-flash,0.08,0.1296
